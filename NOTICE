@@ -1,0 +1,5 @@
+The constants SLOW_COMMANDS_REMINDER (agent.py), PLAN_FIRST (progress.py) and REFUSAL_NOTE
+(refusals.py) are quoted word for word from Anthropic's documentation page "Prompting Claude
+Opus 5.6" (https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6),
+which presents them for developers to use in their own applications. They are not covered by
+this project's MIT license and remain subject to Anthropic's terms.
